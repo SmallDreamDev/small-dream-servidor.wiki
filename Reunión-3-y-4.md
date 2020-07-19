@@ -7,3 +7,5 @@ Fecha: 19/07/2020
 
 * Se dividieron las tareas de las que se hará un seguimiento utilizando [este tablero](https://github.com/SmallDreamDev/small-dream-servidor/projects/1) tipo Kanban.
 * Hemos decidido prescindir del requisito de comunicación en LAN. No es necesario y podemos solventarlo creando un sistema de cuentas de usuario. Se ha añadido como tarea al proyecto. El Product Owner ha aceptado la propuesta de dicho sistema.
+
+Nota: La reunión dos tuvo lugar pero no hubo avances reseñables.
